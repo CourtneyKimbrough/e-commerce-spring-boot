@@ -22,24 +22,24 @@ public class Vacation {
     private Long id;
 
     @Column(name = "vacation_title")
-    private String vacationTitle;
+    private String vacation_title;
 
     @Column(name = "description")
     private String description;
 
     @Column(name = "image_url")
-    private String imageUrl;
+    private String image_URL;
 
     @Column(name = "travel_fare_price")
-    private String travelPrice;
+    private String travel_price;
 
     @CreationTimestamp
     @Column(name = "create_date")
-    private Date createDate;
+    private Date create_date;
 
     @UpdateTimestamp
     @Column(name = "last_update")
-    private Date lastUpdate;
+    private Date last_update;
 
     @OneToMany(mappedBy = "vacation")
     private Set<Excursion> excursions = new HashSet<>();
