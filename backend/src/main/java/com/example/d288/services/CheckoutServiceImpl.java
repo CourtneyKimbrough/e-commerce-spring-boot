@@ -24,6 +24,11 @@ public class CheckoutServiceImpl implements CheckoutService {
     @Transactional
     public PurchaseResponse placeOrder(Purchase purchase) {
         Cart cart = purchase.getCart();
+
+        if (cart == null || cart.getCartItems() == null || cart.getCartItems().isEmpty()) {
+            return new PurchaseResponse("ERROR: Cannot place order with empty cart.");
+        }
+
         cart.setStatus(ordered);
         String orderTrackingNumber = generateOrderTrackingNumber();
         cart.setOrderTrackingNumber(orderTrackingNumber);
