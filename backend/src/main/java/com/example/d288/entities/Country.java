@@ -11,16 +11,16 @@ import java.util.HashSet;
 import java.util.Set;
 
 @Entity
-@Table(name="customers")
+@Table(name="countries")
 @Getter
 @Setter
 public class Country {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "division_id")
+    @Column(name = "country_id")
     private Long id;
 
-    @Column(name = "country_name")
+    @Column(name = "country")
     private String countryName;
 
     @CreationTimestamp
