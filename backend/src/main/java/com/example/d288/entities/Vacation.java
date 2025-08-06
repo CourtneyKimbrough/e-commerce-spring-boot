@@ -6,6 +6,7 @@ import lombok.Setter;
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
 
+import java.math.BigDecimal;
 import java.util.Date;
 import java.util.HashSet;
 import java.util.Set;
@@ -31,7 +32,7 @@ public class Vacation {
     private String image_URL;
 
     @Column(name = "travel_fare_price")
-    private String travel_price;
+    private BigDecimal travel_price;
 
     @CreationTimestamp
     @Column(name = "create_date")

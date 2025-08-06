@@ -6,6 +6,7 @@ import lombok.Setter;
 import org.hibernate.annotations.CreationTimestamp;
 import org.hibernate.annotations.UpdateTimestamp;
 
+import java.math.BigDecimal;
 import java.util.Date;
 import java.util.HashSet;
 import java.util.Set;
@@ -24,7 +25,7 @@ public class Excursion {
     private String excursion_title;
 
     @Column(name = "excursion_price")
-    private String excursion_price;
+    private BigDecimal excursion_price;
 
     @Column(name = "image_url")
     private String image_URL;
