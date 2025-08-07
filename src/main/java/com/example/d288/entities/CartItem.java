@@ -37,7 +37,7 @@ public class CartItem {
     private Vacation vacation;
 
     @ManyToMany
-    @JoinTable(name = "cartitem_excursions", joinColumns = @JoinColumn(name = "cart_item_id"), inverseJoinColumns = @JoinColumn(name = "excursion_id"))
+    @JoinTable(name = "excursion_cartitem", joinColumns = @JoinColumn(name = "cart_item_id"), inverseJoinColumns = @JoinColumn(name = "excursion_id"))
     private Set<Excursion> excursions = new HashSet<>();
 
     public Long getId() {
