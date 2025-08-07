@@ -5,10 +5,16 @@ import lombok.Getter;
 import lombok.NonNull;
 import lombok.Setter;
 
-@Getter
-@Setter
-@Data
+
 public class PurchaseResponse {
 
     private final String orderTrackingNumber;
+
+    public PurchaseResponse(String orderTrackingNumber) {
+        this.orderTrackingNumber = orderTrackingNumber;
+    }
+
+    public String getOrderTrackingNumber() {
+        return orderTrackingNumber;
+    }
 }

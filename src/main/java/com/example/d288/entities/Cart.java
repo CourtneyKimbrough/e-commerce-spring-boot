@@ -13,9 +13,78 @@ import java.util.Set;
 
 @Entity
 @Table(name="carts")
-@Getter
-@Setter
 public class Cart {
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public String getOrderTrackingNumber() {
+        return orderTrackingNumber;
+    }
+
+    public void setOrderTrackingNumber(String orderTrackingNumber) {
+        this.orderTrackingNumber = orderTrackingNumber;
+    }
+
+    public Date getCreate_date() {
+        return create_date;
+    }
+
+    public void setCreate_date(Date create_date) {
+        this.create_date = create_date;
+    }
+
+    public Date getLast_update() {
+        return last_update;
+    }
+
+    public void setLast_update(Date last_update) {
+        this.last_update = last_update;
+    }
+
+    public BigDecimal getPackage_price() {
+        return package_price;
+    }
+
+    public void setPackage_price(BigDecimal package_price) {
+        this.package_price = package_price;
+    }
+
+    public Integer getParty_size() {
+        return party_size;
+    }
+
+    public void setParty_size(Integer party_size) {
+        this.party_size = party_size;
+    }
+
+    public StatusType getStatus() {
+        return status;
+    }
+
+    public void setStatus(StatusType status) {
+        this.status = status;
+    }
+
+    public Customer getCustomer() {
+        return customer;
+    }
+
+    public void setCustomer(Customer customer) {
+        this.customer = customer;
+    }
+
+    public Set<CartItem> getCartItems() {
+        return cartItems;
+    }
+
+    public void setCartItems(Set<CartItem> cartItems) {
+        this.cartItems = cartItems;
+    }
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
